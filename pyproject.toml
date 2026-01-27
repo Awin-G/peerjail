@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peerjail"
+version = "0.1.0"
+description = "qBittorrent peer 监管工具"
+authors = [
+    { name = "User", email = "user@example.com" }
+]
+requires-python = ">=3.8"
+dependencies = [
+    "requests",
+    "peewee"
+]
+
+[project.scripts]
+peerjail = "peerjail.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/user/peerjail"
